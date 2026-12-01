@@ -1,0 +1,4 @@
+account_id,customer_name,account_type,balance_usd,updated_at
+ACC-101,Alice Ray,SAVINGS,1500.50,2026-11-01T08:00:00Z
+ACC-102,Bob Singh,CHECKING,3200.00,2026-11-02T09:30:00Z
+ACC-103,Clara Diaz,SAVINGS,875.25,2026-11-03T11:15:00Z
